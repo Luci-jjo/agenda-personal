@@ -88,6 +88,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
+  <link rel="stylesheet" href="{{ asset('css/style.css') }}">
   <title>Minha Agenda</title>
   <style>
     /* Estilo geral */
@@ -96,8 +97,10 @@
       max-width: 900px;
       margin: 40px auto;
       padding: 0 20px;
-      background: #f9fafb;
       color: #333;
+      background-image: url(https://img.magnific.com/fotos-premium/uma-academia-com-uma-placa-que-diz-academia-na-parede_1013369-51517.jpg?w=360%20360w,%20https://img.magnific.com/fotos-premium/uma-academia-com-uma-placa-que-diz-academia-na-parede_1013369-51517.jpg?w=740%20740w,%20https://img.magnific.com/fotos-premium/uma-academia-com-uma-placa-que-diz-academia-na-parede_1013369-51517.jpg?w=1060%201060w,%20https://img.magnific.com/fotos-premium/uma-academia-com-uma-placa-que-diz-academia-na-parede_1013369-51517.jpg?w=1480%201480w,%20https://img.magnific.com/fotos-premium/uma-academia-com-uma-placa-que-diz-academia-na-parede_1013369-51517.jpg?w=2000%202000w);
+      background-repeat: no-repeat;
+      background-size:100%;
     }
 
     h1 {
